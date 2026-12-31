@@ -1,0 +1,292 @@
+/* GENERAL */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    color: #333;
+}
+
+
+/* HEADER */
+
+header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #fff;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+}
+
+.Fashionhub {
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+}
+
+.search-bar {
+    display: flex;
+    gap: 10px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    color: grey;
+    font-size: 18px;
+    gap: 20px;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 550px;
+    overflow: hidden;
+}
+
+.hero img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center center;
+    z-index: 0;
+}
+
+.hero h1 {
+    position: relative;
+    text-align: center;
+    font-size: 36px;
+    font-weight: bold;
+    z-index: 2;
+    color: #fff;
+}
+
+.hero p {
+    position: relative;
+    text-align: center;
+    z-index: 2;
+    color: #fff;
+}
+
+.hero button {
+    position: relative;
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    z-index: 2;
+}
+
+
+/* CATEGORIES */
+
+.categories {
+    padding: 40px 50px;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 20px;
+    row-gap: 25px;
+    align-items: start;
+}
+
+.category1-card {
+    grid-column: 1;
+    grid-row: 1 / 3;
+}
+
+.category2-card {
+    grid-column: 2 / 4;
+    grid-row: 1;
+}
+
+.category3-card {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.category4-card {
+    grid-column: 3;
+    grid-row: 2;
+}
+
+
+/* FEATURED PRODUCTS */
+
+.product-grid {
+    margin: 40px 100px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.featured-products h2 {
+    margin-left: 0;
+    padding-left: 50px;
+}
+
+
+/* FOOTER */
+
+footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 30px 50px;
+    gap: 30px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    font-weight: bold;
+    color: #333;
+}
+
+
+/* TABLET RESPONSIVE */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        padding: 15px 20px;
+        gap: 15px;
+    }
+
+    .categories {
+        padding: 20px;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .category1-card,
+    .category2-card,
+    .category3-card,
+    .category4-card {
+        grid-column: auto;
+        grid-row: auto;
+        width: 100%;
+    }
+
+    .category-grid img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+    }
+
+    .product-grid {
+        margin: 20px;
+        gap: 20px;
+    }
+
+    footer {
+        padding: 25px 20px;
+        gap: 20px;
+    }
+
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media screen and (max-width: 480px) {
+
+    header {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        font-size: 14px;
+    }
+
+    .Fashionhub {
+        font-size: 24px;
+    }
+
+    .hero {
+        height: 350px;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .hero button {
+        font-size: 14px;
+    }
+
+    .categories {
+        padding: 15px;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .category1-card,
+    .category2-card,
+    .category3-card,
+    .category4-card {
+        grid-column: 1;
+        grid-row: auto;
+        width: 100%;
+    }
+
+    .category-grid img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+    }
+
+    .product-grid {
+        margin: 15px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .featured-products h2 {
+        padding-left: 15px;
+    }
+
+    footer {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+        gap: 25px;
+    }
+
+}
